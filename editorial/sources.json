@@ -1,0 +1,56 @@
+[
+  {
+    "name": "MIT News — AI",
+    "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+    "radars": [
+      "技术",
+      "产业"
+    ]
+  },
+  {
+    "name": "MIT News — Energy",
+    "url": "https://news.mit.edu/rss/topic/energy",
+    "radars": [
+      "产业",
+      "技术"
+    ]
+  },
+  {
+    "name": "BBC World",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "radars": [
+      "热点"
+    ]
+  },
+  {
+    "name": "BBC Business",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "radars": [
+      "商业",
+      "产业"
+    ]
+  },
+  {
+    "name": "The Guardian World",
+    "url": "https://www.theguardian.com/world/rss",
+    "radars": [
+      "热点"
+    ]
+  },
+  {
+    "name": "The Guardian Technology",
+    "url": "https://www.theguardian.com/uk/technology/rss",
+    "radars": [
+      "技术",
+      "商业"
+    ]
+  },
+  {
+    "name": "BBC 中文",
+    "url": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml",
+    "radars": [
+      "热点",
+      "产业"
+    ]
+  }
+]
